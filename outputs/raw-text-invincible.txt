@@ -1,0 +1,26 @@
+INVOICE / PURCHASE ORDER — INTERNAL REVIEW MOCK
+CUSTOMER / SHIP TO: INVINCIBLE BOAT COMPANY
+SHIP TO ADDRESS: 6593 19TH ST E, SARASOTA FL 34243
+ATTN: RECEIVING · BOAT HULL PROJECT 1441
+BILL TO / VENDOR: MIAMI PRESTIGE INTERIORS · 3000 NW 125TH STREET UNIT C · MIAMI FL 33167
+PO #: PD25435    ORDER DATE: 4/17/2026     REQUEST SHIP DATE: 5/18/2026
+Hull note: Hull #1441 — 36C
+
+LINE ITEM DETAIL
+01  IN03-Y-R3  Set of 3 Single Helm Seats for First Row with Sliders and 4 armrests total (white hardware) -
+    Honeycomb style - Revision3  QTY 1  UNIT 6421
+02  IN3506-H-Y-R1 Rear facing seat and hinged backrest - Honeycomb style (3 pcs)  QTY 1  UNIT 1575
+03  IN3509-Y Knee Pad console 35 and 35 Ext - Honeycomb style (1 pc)  QTY 1  UNIT 268
+04  IN0024-Y-R1 Jump seats 2021 version (2 pcs) Honeycomb (Revision 1)  QTY 1  UNIT 593
+05  IN3501-DD-Y-R2 Coaming Panels with Dive Door (No Jump Seats) - Honeycomb Style  QTY 1  UNIT 3122
+06  IN3512-W-Y-R3 Extended Console with Center AND Side Armrests (For Windshield) (Taco Bracket)
+    - Honeycomb Style  QTY 1  UNIT 3313
+07  IN-CUSTOM MATERIAL SEC  Custom Material Secondary Color  QTY 1  UNIT 270
+08  IN-CUSTOM PIPING  Custom Material Finish Piping  QTY 1  UNIT 184
+
+NOTES ON MATERIAL SPEC
+PRIMARY: Capriccio Dover White 10200-0026
+ACCENT: HIT-8902 Fog · Piping: HIT-8902 Fog
+ACCENT PIPING FLAG: YES
+TOP STITCH: CLEAR · DIAMOND/HONEYCOMB STITCH: CLEAR
+LOGO COLOR: CANE GREY · SPECIAL INST: N/A

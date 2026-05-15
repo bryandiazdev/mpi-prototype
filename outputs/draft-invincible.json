@@ -1,0 +1,745 @@
+{
+  "customer_name": "INVINCIBLE BOAT COMPANY",
+  "po_number": "PD25435",
+  "order_date": "4/17/2026",
+  "requested_ship_date": "5/18/2026",
+  "shipping_address": "6593 19th St E, Sarasota FL 34243",
+  "shipping_notes": "Hull #1441 · 36C · confirm berth + offload crane timing with Sarasota yard gate.",
+  "billing_information": "Miami Prestige Interiors · 3000 NW 125th Street, Unit C · Miami FL 33167",
+  "source_document": "invincible.pdf",
+  "extraction_method": "invincible_deterministic_fallback",
+  "extracted_materials": [
+    {
+      "label": "Primary vinyl",
+      "value": "Capriccio Dover White 10200-0026"
+    },
+    {
+      "label": "Accent vinyl",
+      "value": "HIT-8902 Fog"
+    },
+    {
+      "label": "Piping callouts",
+      "value": "HIT-8902 Fog matching accent piping flag Y"
+    },
+    {
+      "label": "Stitch directives",
+      "value": "Top stitch CLEAR · diamond/honeycomb stitch CLEAR per customer notes."
+    },
+    {
+      "label": "Logo embroidery",
+      "value": "Cane Grey · special manufacturing instructions marked N/A"
+    }
+  ],
+  "boat_model": "36C",
+  "hull_number": "1441",
+  "line_items": [
+    {
+      "raw_description": "IN03-Y-R3 Set of 3 Single Helm Seats for First Row with Sliders and 4 armrests total (white hardware) - Honeycomb style - Revision3",
+      "matched_part_number": "IN03-Y-R3",
+      "quantity": 1,
+      "unit_price": 6421,
+      "confidence": 0.94,
+      "needs_review": false,
+      "review_reason": "Explicit internal-style SKU fragment detected — treated as BOM candidate. Marine component cues matched: single helm seats, helm seats — SKU matching still catalog-grounded.",
+      "found_in_reference_file": true,
+      "semantic_trace_id": "struct-0-45e3ec81-970b-47e0-9273-448f87f5ad71",
+      "candidate_text_sent_to_matcher": "IN03-Y-R3 Set of 3 Single Helm Seats for First Row with Sliders and 4 armrests total (white hardware) - Honeycomb style - Revision3",
+      "semantic_classification_at_intake": "line_item_candidate",
+      "match_type": "authoritative_match",
+      "confidence_visualization": "authoritative",
+      "reviewer_recommendations": [
+        "verify_shipping_destination · Verify shipping destination plus marina gate constraints with logistics."
+      ],
+      "canonical_catalog_title": "Single Helm Seats First Row Slider Package",
+      "suggested_list_price": 6421,
+      "match_reason_codes": [
+        "marine_lexicon_overlap",
+        "exact_sku_detected",
+        "mock_catalog_hit",
+        "workbook_catalog_hit",
+        "revision_token_match",
+        "material_package_overlap"
+      ],
+      "uncertainty_flags": [
+        "missing_quantity"
+      ],
+      "catalog_source": "customer-provided SKU",
+      "explainability_plain": "Customer text cited seating hardware such as rear-facing or hinged assemblies that map to traveler language for this SKU family. Marine component terminology matched (single helm seats, helm seats). Alias scaffolding pulled from condensed matcher text (“in03-y-r3 set single helm seats first row sliders armrests total white hardware honeycomb …”). Marine upholstery vocabulary overlapped canonical component language. Narrative included an authoritative MPI/Vendor-style SKU cue. Signal mock catalog hit surfaced during deterministic reconcile. Additional reconcile codes remain listed on the row."
+    },
+    {
+      "raw_description": "IN3506-H-Y-R1 Rear facing seat and hinged backrest - Honeycomb style (3 pcs)",
+      "matched_part_number": "IN3506-H-Y-R1",
+      "quantity": 1,
+      "unit_price": 1575,
+      "confidence": 0.94,
+      "needs_review": true,
+      "review_reason": "Explicit internal-style SKU fragment detected — treated as BOM candidate. Marine component cues matched: rear facing seat, hinged backrest — SKU matching still catalog-grounded.",
+      "alternate_matches": [
+        {
+          "part_number": "IN3509-Y",
+          "confidence": 0,
+          "reason": "Same manufacturing family / revision-adjacent SKU"
+        },
+        {
+          "part_number": "IN3501-DD-Y-R2",
+          "confidence": 0.05,
+          "reason": "Same manufacturing family / revision-adjacent SKU"
+        },
+        {
+          "part_number": "IN3506-H-Y-R0",
+          "confidence": 0.407,
+          "reason": "Same manufacturing family / revision-adjacent SKU"
+        }
+      ],
+      "found_in_reference_file": true,
+      "semantic_trace_id": "struct-1-9b2ed2af-6dca-41bf-b515-5a5d75b3c092",
+      "candidate_text_sent_to_matcher": "IN3506-H-Y-R1 Rear facing seat and hinged backrest - Honeycomb style (3 pcs)",
+      "semantic_classification_at_intake": "line_item_candidate",
+      "match_type": "authoritative_match",
+      "confidence_visualization": "authoritative",
+      "reviewer_recommendations": [
+        "verify_shipping_destination · Verify shipping destination plus marina gate constraints with logistics."
+      ],
+      "canonical_catalog_title": "Rear Facing Seat Hinged Backrest",
+      "suggested_list_price": 1575,
+      "match_reason_codes": [
+        "marine_lexicon_overlap",
+        "exact_sku_detected",
+        "mock_catalog_hit",
+        "workbook_catalog_hit",
+        "revision_token_match",
+        "material_package_overlap"
+      ],
+      "uncertainty_flags": [
+        "catalog_multiple_neighbors",
+        "missing_quantity"
+      ],
+      "catalog_source": "customer-provided SKU",
+      "explainability_plain": "Customer text cited seating hardware such as rear-facing or hinged assemblies that map to traveler language for this SKU family. Marine component terminology matched (rear facing seat, hinged backrest). Alias scaffolding pulled from condensed matcher text (“in3506-h-y-r1 rear facing seat hinged backrest honeycomb style pieces…”). Marine upholstery vocabulary overlapped canonical component language. Narrative included an authoritative MPI/Vendor-style SKU cue. Signal mock catalog hit surfaced during deterministic reconcile. Additional reconcile codes remain listed on the row. QA still insists on workbook sign-off even when confidence reads authoritative."
+    },
+    {
+      "raw_description": "IN3509-Y Knee Pad console 35 and 35 Ext - Honeycomb style (1 pc)",
+      "matched_part_number": "IN3509-Y",
+      "quantity": 1,
+      "unit_price": 268,
+      "confidence": 0.94,
+      "needs_review": true,
+      "review_reason": "Explicit internal-style SKU fragment detected — treated as BOM candidate. Marine component cues matched: knee pad console, knee pad — SKU matching still catalog-grounded.",
+      "alternate_matches": [
+        {
+          "part_number": "IN3506-H-Y-R1",
+          "confidence": 0,
+          "reason": "Same manufacturing family / revision-adjacent SKU"
+        },
+        {
+          "part_number": "IN3501-DD-Y-R2",
+          "confidence": 0.053,
+          "reason": "Same manufacturing family / revision-adjacent SKU"
+        },
+        {
+          "part_number": "IN3506-H-Y-R0",
+          "confidence": 0,
+          "reason": "Same manufacturing family / revision-adjacent SKU"
+        }
+      ],
+      "found_in_reference_file": true,
+      "semantic_trace_id": "struct-2-4294be60-0286-4b64-bef7-871cad384b7c",
+      "candidate_text_sent_to_matcher": "IN3509-Y Knee Pad console 35 and 35 Ext - Honeycomb style (1 pc)",
+      "semantic_classification_at_intake": "line_item_candidate",
+      "match_type": "authoritative_match",
+      "confidence_visualization": "authoritative",
+      "reviewer_recommendations": [
+        "verify_shipping_destination · Verify shipping destination plus marina gate constraints with logistics."
+      ],
+      "canonical_catalog_title": "Knee Pad Console 35 / 35 Ext",
+      "suggested_list_price": 268,
+      "match_reason_codes": [
+        "marine_lexicon_overlap",
+        "exact_sku_detected",
+        "mock_catalog_hit",
+        "workbook_catalog_hit",
+        "material_package_overlap"
+      ],
+      "uncertainty_flags": [
+        "catalog_multiple_neighbors",
+        "missing_quantity"
+      ],
+      "catalog_source": "customer-provided SKU",
+      "explainability_plain": "Customer text cited seating hardware such as rear-facing or hinged assemblies that map to traveler language for this SKU family. Marine component terminology matched (knee pad console, knee pad). Alias scaffolding pulled from condensed matcher text (“in3509-y knee pad console 35 35 extended honeycomb style pieces…”). Marine upholstery vocabulary overlapped canonical component language. Narrative included an authoritative MPI/Vendor-style SKU cue. Signal mock catalog hit surfaced during deterministic reconcile. Additional reconcile codes remain listed on the row. QA still insists on workbook sign-off even when confidence reads authoritative."
+    },
+    {
+      "raw_description": "IN0024-Y-R1 Jump seats 2021 version (2 pcs) Honeycomb (Revision 1)",
+      "matched_part_number": "IN0024-Y-R1",
+      "quantity": 1,
+      "unit_price": 593,
+      "confidence": 0.94,
+      "needs_review": false,
+      "review_reason": "Explicit internal-style SKU fragment detected — treated as BOM candidate. Marine component cues matched: jump seats — SKU matching still catalog-grounded.",
+      "found_in_reference_file": true,
+      "semantic_trace_id": "struct-3-1f9d6716-e37b-4015-a10c-b28430f274c0",
+      "candidate_text_sent_to_matcher": "IN0024-Y-R1 Jump seats 2021 version (2 pcs) Honeycomb (Revision 1)",
+      "semantic_classification_at_intake": "line_item_candidate",
+      "match_type": "authoritative_match",
+      "confidence_visualization": "authoritative",
+      "reviewer_recommendations": [
+        "verify_shipping_destination · Verify shipping destination plus marina gate constraints with logistics."
+      ],
+      "canonical_catalog_title": "Jump Seats Honeycomb Revision 1",
+      "suggested_list_price": 593,
+      "match_reason_codes": [
+        "marine_lexicon_overlap",
+        "exact_sku_detected",
+        "mock_catalog_hit",
+        "workbook_catalog_hit",
+        "revision_token_match",
+        "material_package_overlap"
+      ],
+      "uncertainty_flags": [
+        "missing_quantity"
+      ],
+      "catalog_source": "customer-provided SKU",
+      "explainability_plain": "Customer text cited seating hardware such as rear-facing or hinged assemblies that map to traveler language for this SKU family. Marine component terminology matched (jump seats). Alias scaffolding pulled from condensed matcher text (“in0024-y-r1 jump seats 2021 version pieces honeycomb revision…”). Marine upholstery vocabulary overlapped canonical component language. Narrative included an authoritative MPI/Vendor-style SKU cue. Signal mock catalog hit surfaced during deterministic reconcile. Additional reconcile codes remain listed on the row."
+    },
+    {
+      "raw_description": "IN3501-DD-Y-R2 Coaming Panels with Dive Door (No Jump Seats) - Honeycomb Style",
+      "matched_part_number": "IN3501-DD-Y-R2",
+      "quantity": 1,
+      "unit_price": 3122,
+      "confidence": 0.94,
+      "needs_review": true,
+      "review_reason": "Explicit internal-style SKU fragment detected — treated as BOM candidate. Marine component cues matched: coaming panels, jump seats, dive door, coaming — SKU matching still catalog-grounded.",
+      "alternate_matches": [
+        {
+          "part_number": "IN3506-H-Y-R1",
+          "confidence": 0,
+          "reason": "Same manufacturing family / revision-adjacent SKU"
+        },
+        {
+          "part_number": "IN3509-Y",
+          "confidence": 0,
+          "reason": "Same manufacturing family / revision-adjacent SKU"
+        },
+        {
+          "part_number": "IN3506-H-Y-R0",
+          "confidence": 0,
+          "reason": "Same manufacturing family / revision-adjacent SKU"
+        }
+      ],
+      "found_in_reference_file": true,
+      "semantic_trace_id": "struct-4-23acb155-c78b-413f-912b-38e5ea5faad8",
+      "candidate_text_sent_to_matcher": "IN3501-DD-Y-R2 Coaming Panels with Dive Door (No Jump Seats) - Honeycomb Style",
+      "semantic_classification_at_intake": "line_item_candidate",
+      "match_type": "authoritative_match",
+      "confidence_visualization": "authoritative",
+      "reviewer_recommendations": [
+        "verify_shipping_destination · Verify shipping destination plus marina gate constraints with logistics."
+      ],
+      "canonical_catalog_title": "Coaming Panels Dive Door Honeycomb",
+      "suggested_list_price": 3122,
+      "match_reason_codes": [
+        "marine_lexicon_overlap",
+        "exact_sku_detected",
+        "mock_catalog_hit",
+        "workbook_catalog_hit",
+        "revision_token_match",
+        "material_package_overlap"
+      ],
+      "uncertainty_flags": [
+        "catalog_multiple_neighbors",
+        "missing_quantity"
+      ],
+      "catalog_source": "customer-provided SKU",
+      "explainability_plain": "Customer text cited seating hardware such as rear-facing or hinged assemblies that map to traveler language for this SKU family. Marine component terminology matched (coaming panels, jump seats, dive door). Alias scaffolding pulled from condensed matcher text (“in3501-dd-y-r2 coaming panels dive door no jump seats honeycomb style…”). Marine upholstery vocabulary overlapped canonical component language. Narrative included an authoritative MPI/Vendor-style SKU cue. Signal mock catalog hit surfaced during deterministic reconcile. Additional reconcile codes remain listed on the row. QA still insists on workbook sign-off even when confidence reads authoritative."
+    },
+    {
+      "raw_description": "IN3512-W-Y-R3 Extended Console with Center AND Side Armrests (For Windshield) (Taco Bracket) - Honeycomb Style",
+      "matched_part_number": "IN3512-W-Y-R3",
+      "quantity": 1,
+      "unit_price": 3313,
+      "confidence": 0.94,
+      "needs_review": false,
+      "review_reason": "Explicit internal-style SKU fragment detected — treated as BOM candidate. Marine component cues matched: extended console, side armrests — SKU matching still catalog-grounded.",
+      "found_in_reference_file": true,
+      "semantic_trace_id": "struct-5-474dbe40-f78a-439d-a075-1bc8c8f81523",
+      "candidate_text_sent_to_matcher": "IN3512-W-Y-R3 Extended Console with Center AND Side Armrests (For Windshield) (Taco Bracket) - Honeycomb Style",
+      "semantic_classification_at_intake": "line_item_candidate",
+      "match_type": "authoritative_match",
+      "confidence_visualization": "authoritative",
+      "reviewer_recommendations": [
+        "verify_shipping_destination · Verify shipping destination plus marina gate constraints with logistics."
+      ],
+      "canonical_catalog_title": "Extended Console Center + Side Armrests Windshield Taco",
+      "suggested_list_price": 3313,
+      "match_reason_codes": [
+        "marine_lexicon_overlap",
+        "exact_sku_detected",
+        "mock_catalog_hit",
+        "workbook_catalog_hit",
+        "revision_token_match",
+        "material_package_overlap"
+      ],
+      "uncertainty_flags": [
+        "missing_quantity"
+      ],
+      "catalog_source": "customer-provided SKU",
+      "explainability_plain": "Customer text cited seating hardware such as rear-facing or hinged assemblies that map to traveler language for this SKU family. Marine component terminology matched (extended console, side armrests). Alias scaffolding pulled from condensed matcher text (“in3512-w-y-r3 extended console center side armrests windshield taco bracket honeycomb styl…”). Marine upholstery vocabulary overlapped canonical component language. Narrative included an authoritative MPI/Vendor-style SKU cue. Signal mock catalog hit surfaced during deterministic reconcile. Additional reconcile codes remain listed on the row."
+    },
+    {
+      "raw_description": "IN-CUSTOM MATERIAL SEC Custom Material Secondary Color",
+      "matched_part_number": "IN-CUSTOM MATERIAL SEC CUSTOM MATERIAL SECONDARY COLOR",
+      "quantity": 1,
+      "unit_price": 270,
+      "confidence": 0.38,
+      "needs_review": true,
+      "review_reason": "Customer cited SKU absent from canonical mock marine catalog — ERP reconciliation required before job creation. Structured PO SKU token overrides narrative-only classification drift.",
+      "alternate_matches": [
+        {
+          "part_number": "IN-CUSTOM MATERIAL SEC",
+          "confidence": 0.814,
+          "reason": "Semantic alias overlap vs narrative (no authoritative hit)."
+        },
+        {
+          "part_number": "IN-CUSTOM PIPING",
+          "confidence": 0.237,
+          "reason": "Semantic alias overlap vs narrative (no authoritative hit)."
+        },
+        {
+          "part_number": "IN03-Y-R3",
+          "confidence": 0,
+          "reason": "Semantic alias overlap vs narrative (no authoritative hit)."
+        },
+        {
+          "part_number": "IN3506-H-Y-R1",
+          "confidence": 0,
+          "reason": "Semantic alias overlap vs narrative (no authoritative hit)."
+        }
+      ],
+      "found_in_reference_file": false,
+      "semantic_trace_id": "struct-6-5acfe31a-47c5-40ae-8612-d003b8d1576f",
+      "candidate_text_sent_to_matcher": "IN-CUSTOM MATERIAL SEC Custom Material Secondary Color",
+      "semantic_classification_at_intake": "line_item_candidate",
+      "match_type": "catalog_missing",
+      "confidence_visualization": "unresolved",
+      "reviewer_recommendations": [
+        "request_finalized_po · Request finalized PO PDF with authoritative SKU revision block from customer."
+      ],
+      "match_reason_codes": [
+        "exact_sku_detected",
+        "semantic_similarity"
+      ],
+      "uncertainty_flags": [
+        "catalog_gap",
+        "catalog_multiple_neighbors"
+      ],
+      "catalog_source": "unmatched · manual review",
+      "explainability_plain": "Alias scaffolding pulled from condensed matcher text (“in-custom material sec custom material secondary color…”). Narrative included an authoritative MPI/Vendor-style SKU cue. Semantic similarity compensated when SKU tokens drifted versus catalog aliases. Catalog attribution: unmatched · manual review. Review required: Customer cited SKU absent from canonical mock marine catalog — ERP reconciliation required before job creation. Structured PO SKU token overrides narrative-only classification drift."
+    },
+    {
+      "raw_description": "IN-CUSTOM PIPING Custom Material Finish Piping",
+      "matched_part_number": "IN-CUSTOM PIPING CUSTOM MATERIAL FINISH PIPING",
+      "quantity": 1,
+      "unit_price": 184,
+      "confidence": 0.38,
+      "needs_review": true,
+      "review_reason": "Customer cited SKU absent from canonical mock marine catalog — ERP reconciliation required before job creation. Structured PO SKU token overrides narrative-only classification drift.",
+      "alternate_matches": [
+        {
+          "part_number": "IN-CUSTOM PIPING",
+          "confidence": 0.78,
+          "reason": "Semantic alias overlap vs narrative (no authoritative hit)."
+        },
+        {
+          "part_number": "IN-CUSTOM MATERIAL SEC",
+          "confidence": 0.317,
+          "reason": "Semantic alias overlap vs narrative (no authoritative hit)."
+        },
+        {
+          "part_number": "IN03-Y-R3",
+          "confidence": 0,
+          "reason": "Semantic alias overlap vs narrative (no authoritative hit)."
+        },
+        {
+          "part_number": "IN3506-H-Y-R1",
+          "confidence": 0,
+          "reason": "Semantic alias overlap vs narrative (no authoritative hit)."
+        }
+      ],
+      "found_in_reference_file": false,
+      "semantic_trace_id": "struct-7-487cc341-412e-4490-9c0e-0416a32c4602",
+      "candidate_text_sent_to_matcher": "IN-CUSTOM PIPING Custom Material Finish Piping",
+      "semantic_classification_at_intake": "line_item_candidate",
+      "match_type": "catalog_missing",
+      "confidence_visualization": "unresolved",
+      "reviewer_recommendations": [
+        "request_finalized_po · Request finalized PO PDF with authoritative SKU revision block from customer."
+      ],
+      "match_reason_codes": [
+        "exact_sku_detected",
+        "semantic_similarity"
+      ],
+      "uncertainty_flags": [
+        "catalog_gap",
+        "catalog_multiple_neighbors"
+      ],
+      "catalog_source": "unmatched · manual review",
+      "explainability_plain": "Alias scaffolding pulled from condensed matcher text (“in-custom piping custom material finish piping…”). Narrative included an authoritative MPI/Vendor-style SKU cue. Semantic similarity compensated when SKU tokens drifted versus catalog aliases. Material or quilting finish cues tethered narration to BOM-adjacent metadata. Catalog attribution: unmatched · manual review. Review required: Customer cited SKU absent from canonical mock marine catalog — ERP reconciliation required before job creation. Structured PO SKU token overrides narrative-only classification drift."
+    }
+  ],
+  "intake_semantic_lines": [
+    {
+      "id": "struct-0-45e3ec81-970b-47e0-9273-448f87f5ad71",
+      "raw_line": "IN03-Y-R3 Set of 3 Single Helm Seats for First Row with Sliders and 4 armrests total (white hardware) - Honeycomb style - Revision3",
+      "normalized_line": "in03-y-r3 set single helm seats first row sliders armrests total white hardware honeycomb style revision3",
+      "classification": "line_item_candidate",
+      "classifier_confidence": 0.98,
+      "marine_lexicon_hits": [
+        "single helm seats",
+        "helm seats"
+      ],
+      "uncertainty_flags": [],
+      "classifier_notes": [
+        "Explicit internal-style SKU fragment detected — treated as BOM candidate.",
+        "Marine component cues matched: single helm seats, helm seats — SKU matching still catalog-grounded."
+      ],
+      "semantic_secondary_labels": [],
+      "routed_to_matcher": true
+    },
+    {
+      "id": "struct-1-9b2ed2af-6dca-41bf-b515-5a5d75b3c092",
+      "raw_line": "IN3506-H-Y-R1 Rear facing seat and hinged backrest - Honeycomb style (3 pcs)",
+      "normalized_line": "in3506-h-y-r1 rear facing seat hinged backrest honeycomb style pieces",
+      "classification": "line_item_candidate",
+      "classifier_confidence": 0.98,
+      "marine_lexicon_hits": [
+        "rear facing seat",
+        "hinged backrest"
+      ],
+      "uncertainty_flags": [],
+      "classifier_notes": [
+        "Explicit internal-style SKU fragment detected — treated as BOM candidate.",
+        "Marine component cues matched: rear facing seat, hinged backrest — SKU matching still catalog-grounded."
+      ],
+      "semantic_secondary_labels": [],
+      "routed_to_matcher": true
+    },
+    {
+      "id": "struct-2-4294be60-0286-4b64-bef7-871cad384b7c",
+      "raw_line": "IN3509-Y Knee Pad console 35 and 35 Ext - Honeycomb style (1 pc)",
+      "normalized_line": "in3509-y knee pad console 35 35 extended honeycomb style pieces",
+      "classification": "line_item_candidate",
+      "classifier_confidence": 0.98,
+      "marine_lexicon_hits": [
+        "knee pad console",
+        "knee pad"
+      ],
+      "uncertainty_flags": [],
+      "classifier_notes": [
+        "Explicit internal-style SKU fragment detected — treated as BOM candidate.",
+        "Marine component cues matched: knee pad console, knee pad — SKU matching still catalog-grounded."
+      ],
+      "semantic_secondary_labels": [],
+      "routed_to_matcher": true
+    },
+    {
+      "id": "struct-3-1f9d6716-e37b-4015-a10c-b28430f274c0",
+      "raw_line": "IN0024-Y-R1 Jump seats 2021 version (2 pcs) Honeycomb (Revision 1)",
+      "normalized_line": "in0024-y-r1 jump seats 2021 version pieces honeycomb revision",
+      "classification": "line_item_candidate",
+      "classifier_confidence": 0.98,
+      "marine_lexicon_hits": [
+        "jump seats"
+      ],
+      "uncertainty_flags": [],
+      "classifier_notes": [
+        "Explicit internal-style SKU fragment detected — treated as BOM candidate.",
+        "Marine component cues matched: jump seats — SKU matching still catalog-grounded."
+      ],
+      "semantic_secondary_labels": [],
+      "routed_to_matcher": true
+    },
+    {
+      "id": "struct-4-23acb155-c78b-413f-912b-38e5ea5faad8",
+      "raw_line": "IN3501-DD-Y-R2 Coaming Panels with Dive Door (No Jump Seats) - Honeycomb Style",
+      "normalized_line": "in3501-dd-y-r2 coaming panels dive door no jump seats honeycomb style",
+      "classification": "line_item_candidate",
+      "classifier_confidence": 0.98,
+      "marine_lexicon_hits": [
+        "coaming panels",
+        "jump seats",
+        "dive door",
+        "coaming"
+      ],
+      "uncertainty_flags": [],
+      "classifier_notes": [
+        "Explicit internal-style SKU fragment detected — treated as BOM candidate.",
+        "Marine component cues matched: coaming panels, jump seats, dive door, coaming — SKU matching still catalog-grounded."
+      ],
+      "semantic_secondary_labels": [],
+      "routed_to_matcher": true
+    },
+    {
+      "id": "struct-5-474dbe40-f78a-439d-a075-1bc8c8f81523",
+      "raw_line": "IN3512-W-Y-R3 Extended Console with Center AND Side Armrests (For Windshield) (Taco Bracket) - Honeycomb Style",
+      "normalized_line": "in3512-w-y-r3 extended console center side armrests windshield taco bracket honeycomb style",
+      "classification": "line_item_candidate",
+      "classifier_confidence": 0.98,
+      "marine_lexicon_hits": [
+        "extended console",
+        "side armrests"
+      ],
+      "uncertainty_flags": [],
+      "classifier_notes": [
+        "Explicit internal-style SKU fragment detected — treated as BOM candidate.",
+        "Marine component cues matched: extended console, side armrests — SKU matching still catalog-grounded."
+      ],
+      "semantic_secondary_labels": [],
+      "routed_to_matcher": true
+    },
+    {
+      "id": "struct-6-5acfe31a-47c5-40ae-8612-d003b8d1576f",
+      "raw_line": "IN-CUSTOM MATERIAL SEC Custom Material Secondary Color",
+      "normalized_line": "in-custom material sec custom material secondary color",
+      "classification": "line_item_candidate",
+      "classifier_confidence": 0.95,
+      "marine_lexicon_hits": [],
+      "uncertainty_flags": [],
+      "classifier_notes": [
+        "Structured PO SKU token overrides narrative-only classification drift."
+      ],
+      "semantic_secondary_labels": [],
+      "routed_to_matcher": true
+    },
+    {
+      "id": "struct-7-487cc341-412e-4490-9c0e-0416a32c4602",
+      "raw_line": "IN-CUSTOM PIPING Custom Material Finish Piping",
+      "normalized_line": "in-custom piping custom material finish piping",
+      "classification": "line_item_candidate",
+      "classifier_confidence": 0.95,
+      "marine_lexicon_hits": [],
+      "uncertainty_flags": [],
+      "classifier_notes": [
+        "Structured PO SKU token overrides narrative-only classification drift."
+      ],
+      "semantic_secondary_labels": [],
+      "routed_to_matcher": true
+    }
+  ],
+  "extracted_entities": {
+    "contact_display_name": "",
+    "contact_email": "",
+    "organization": "INVINCIBLE BOAT COMPANY",
+    "po_status_display": "PD25435",
+    "shipping_status_display": "6593 19th St E, Sarasota FL 34243",
+    "billing_status_display": "Miami Prestige Interiors · 3000 NW 125th Street, Unit C · Miami FL 33167",
+    "hull_number": "1441",
+    "boat_model_hint": "36C",
+    "requested_ship_date": "5/18/2026"
+  },
+  "catalog_reconciliation_summary": {
+    "authoritative_line_matches": 6,
+    "semantic_line_matches": 0,
+    "unresolved_manufacturing_ambiguities": 2,
+    "operational_blockers": [
+      "2 manufacturing line(s) paused on SKU, revision, or fabrication mismatch — review traveler packets before ERP entry."
+    ]
+  },
+  "missing_information": [],
+  "potential_issues": [
+    "Custom finish SKUs flagged — estimator must validate secondary materials + piping before scheduling."
+  ],
+  "human_review_summary": "This draft was created from a structured purchase order sample. 8 narrative row(s) were classified as SKU candidates, producing 8 reconciled line items. Even where catalog ties look strong, this prototype keeps approval on “draft review required” so nothing auto-syncs to ERP. The request still needs catalog confirmation on at least one semantic tie, so keep travelers in draft until those items are closed.\n\nBright-line deterministic PO ingestion with catalog-aligned SKUs.\n\nCustom piping lines auto-flagged for QA even when catalog metadata exists locally.\n\nMonitor revision deltas between PO language and workbook Revision Notes before releasing travelers.",
+  "overall_confidence": 0.8,
+  "approval_status": "draft_review_required",
+  "audit_log": [
+    {
+      "at": "2026-05-14T21:55:53.739Z",
+      "action": "document.hydrate",
+      "detail": "invincible_deterministic_fallback"
+    },
+    {
+      "at": "2026-05-14T21:55:53.739Z",
+      "action": "document.snapshot",
+      "detail": "INVOICE / PURCHASE ORDER — INTERNAL REVIEW MOCK\nCUSTOMER / SHIP TO: INVINCIBLE BOAT COMPANY\nSHIP TO ADDRESS: 6593 19TH ST E, SARASOTA FL 34243\nATTN: RECEIVING · BOAT HULL PROJECT 1441\nBILL TO / VENDOR: MIAMI PRESTIGE INT"
+    },
+    {
+      "at": "2026-05-14T21:55:53.743Z",
+      "action": "semantic.matcher.line.1",
+      "detail": "[deterministic_po_invincible] reconcile=authoritative_match surface=IN03-Y-R3 Set of 3 Single Helm Seats for First Row with Sliders and 4 armres ⇒ IN03-Y-R3 conf=0.940 viz=authoritative workbook=hit semanticFlags=0"
+    },
+    {
+      "at": "2026-05-14T21:55:53.743Z",
+      "action": "semantic.matcher.line.2",
+      "detail": "[deterministic_po_invincible] reconcile=authoritative_match surface=IN3506-H-Y-R1 Rear facing seat and hinged backrest - Honeycomb style (3 pcs) ⇒ IN3506-H-Y-R1 conf=0.940 viz=authoritative workbook=hit semanticFlags=0"
+    },
+    {
+      "at": "2026-05-14T21:55:53.743Z",
+      "action": "semantic.matcher.line.3",
+      "detail": "[deterministic_po_invincible] reconcile=authoritative_match surface=IN3509-Y Knee Pad console 35 and 35 Ext - Honeycomb style (1 pc) ⇒ IN3509-Y conf=0.940 viz=authoritative workbook=hit semanticFlags=0"
+    },
+    {
+      "at": "2026-05-14T21:55:53.743Z",
+      "action": "semantic.matcher.line.4",
+      "detail": "[deterministic_po_invincible] reconcile=authoritative_match surface=IN0024-Y-R1 Jump seats 2021 version (2 pcs) Honeycomb (Revision 1) ⇒ IN0024-Y-R1 conf=0.940 viz=authoritative workbook=hit semanticFlags=0"
+    },
+    {
+      "at": "2026-05-14T21:55:53.743Z",
+      "action": "semantic.matcher.line.5",
+      "detail": "[deterministic_po_invincible] reconcile=authoritative_match surface=IN3501-DD-Y-R2 Coaming Panels with Dive Door (No Jump Seats) - Honeycomb Sty ⇒ IN3501-DD-Y-R2 conf=0.940 viz=authoritative workbook=hit semanticFlags=0"
+    },
+    {
+      "at": "2026-05-14T21:55:53.744Z",
+      "action": "semantic.matcher.line.6",
+      "detail": "[deterministic_po_invincible] reconcile=authoritative_match surface=IN3512-W-Y-R3 Extended Console with Center AND Side Armrests (For Windshield ⇒ IN3512-W-Y-R3 conf=0.940 viz=authoritative workbook=hit semanticFlags=0"
+    },
+    {
+      "at": "2026-05-14T21:55:53.744Z",
+      "action": "semantic.matcher.line.7",
+      "detail": "[deterministic_po_invincible] reconcile=catalog_missing surface=IN-CUSTOM MATERIAL SEC Custom Material Secondary Color ⇒ IN-CUSTOM MATERIAL SEC CUSTOM MATERIAL SECONDARY COLOR conf=0.380 viz=unresolved workbook=miss semanticFlags=0"
+    },
+    {
+      "at": "2026-05-14T21:55:53.744Z",
+      "action": "semantic.matcher.line.8",
+      "detail": "[deterministic_po_invincible] reconcile=catalog_missing surface=IN-CUSTOM PIPING Custom Material Finish Piping ⇒ IN-CUSTOM PIPING CUSTOM MATERIAL FINISH PIPING conf=0.380 viz=unresolved workbook=miss semanticFlags=0"
+    },
+    {
+      "at": "2026-05-14T21:55:53.744Z",
+      "action": "semantic.routing.summary",
+      "detail": "deterministic_po_invincible · staged=8 · sku_pass=8 · commentary_rows=0"
+    },
+    {
+      "at": "2026-05-14T21:55:53.749Z",
+      "action": "finalize.draft_review_gate",
+      "detail": ""
+    }
+  ],
+  "review_delta_groups": [
+    {
+      "id": "operational_blockers",
+      "title": "B. Operational blockers",
+      "deltas": [
+        {
+          "severity": "medium",
+          "message": "2 manufacturing line(s) paused on SKU, revision, or fabrication mismatch — review traveler packets before ERP entry."
+        },
+        {
+          "severity": "medium",
+          "message": "Custom finish SKUs flagged — estimator must validate secondary materials + piping before scheduling."
+        }
+      ]
+    },
+    {
+      "id": "sku_catalog_review",
+      "title": "C. SKU / catalog review",
+      "deltas": [
+        {
+          "severity": "high",
+          "message": "No confident catalog match found for 2 line items — planner must reconcile before demand posts."
+        },
+        {
+          "severity": "medium",
+          "message": "2 SKU row(s) omit an evaluator workbook hit — tie out against the latest spreadsheet extract."
+        },
+        {
+          "severity": "medium",
+          "message": "IN3506-H-Y-R1: Explicit internal-style SKU fragment detected — treated as BOM candidate. Marine component cues matched: rear facing sea.",
+          "source_cue": "“IN3506-H-Y-R1 Rear facing seat and hinged backrest - Honeycomb style (3 pcs)”"
+        },
+        {
+          "severity": "medium",
+          "message": "IN3509-Y: Explicit internal-style SKU fragment detected — treated as BOM candidate. Marine component cues matched: knee pad consol.",
+          "source_cue": "“IN3509-Y Knee Pad console 35 and 35 Ext - Honeycomb style (1 pc)”"
+        },
+        {
+          "severity": "medium",
+          "message": "IN3501-DD-Y-R2: Explicit internal-style SKU fragment detected — treated as BOM candidate. Marine component cues matched: coaming panels,.",
+          "source_cue": "“IN3501-DD-Y-R2 Coaming Panels with Dive Door (No Jump Seats) - Honeycomb Style”"
+        },
+        {
+          "severity": "high",
+          "message": "IN-CUSTOM MATERIAL SEC CUSTOM MATERIAL SECONDARY COLOR: Customer cited SKU absent from canonical mock marine catalog — ERP reconciliation required before job creation. Structur.",
+          "source_cue": "“IN-CUSTOM MATERIAL SEC Custom Material Secondary Color”"
+        },
+        {
+          "severity": "high",
+          "message": "IN-CUSTOM PIPING CUSTOM MATERIAL FINISH PIPING: Customer cited SKU absent from canonical mock marine catalog — ERP reconciliation required before job creation. Structur.",
+          "source_cue": "“IN-CUSTOM PIPING Custom Material Finish Piping”"
+        }
+      ]
+    }
+  ],
+  "recommended_human_actions": [
+    "Validate narrative-led SKU pairings against the MPI workbook or authoritative catalog."
+  ],
+  "production_safety_status": {
+    "mode": "draft_only",
+    "human_review_required": true,
+    "erp_sync_blocked": true,
+    "catalog_confirmation_needed": true,
+    "indicators": {
+      "missing_po": false,
+      "shipping_ambiguity": false,
+      "material_ambiguity": false
+    },
+    "workbook_catalog_loaded": true
+  },
+  "erp_handoff_panel": {
+    "erp_ready": "NO",
+    "production_handoff": "BLOCKED",
+    "reason_plain": "Required order data and catalog confirmation are incomplete — review: Catalog confirmation.",
+    "blockers": [
+      {
+        "id": "po",
+        "label": "Finalized PO",
+        "status": "resolved",
+        "severity": "low",
+        "explanation": "PO number captured — match it to the executed order paperwork before ERP entry.",
+        "source_cue": "PD25435 · PD25435"
+      },
+      {
+        "id": "ship",
+        "label": "Shipping destination",
+        "status": "resolved",
+        "severity": "low",
+        "explanation": "Street-level ship-to present — planners can finalize carrier routing (still confirm berth access offline if needed).",
+        "source_cue": "6593 19th St E, Sarasota FL 34243"
+      },
+      {
+        "id": "mat",
+        "label": "Material / stitching",
+        "status": "resolved",
+        "severity": "low",
+        "explanation": "No ambiguity phrases detected beside material trims on this ingestion slice — still skim traveler notes for deltas."
+      },
+      {
+        "id": "rev",
+        "label": "Revision confirmation",
+        "status": "resolved",
+        "severity": "low",
+        "explanation": "No revision ambiguity surfaced on extracted lines vs catalog fingerprints for this excerpt."
+      },
+      {
+        "id": "hist",
+        "label": "Historical reference",
+        "status": "resolved",
+        "severity": "low",
+        "explanation": "No prior-hull shorthand detected in routed intake."
+      },
+      {
+        "id": "cat",
+        "label": "Catalog confirmation",
+        "status": "active",
+        "severity": "high",
+        "explanation": "At least one demand line lacks a safe catalog pairing — reconcile manually before posting demand.",
+        "source_cue": "IN-CUSTOM MATERIAL SEC CUSTOM MATERIAL SECONDARY COLOR, IN-CUSTOM PIPING CUSTOM MATERIAL FINISH PIPING"
+      }
+    ]
+  },
+  "production_risk_snapshot": {
+    "level": "High",
+    "reason_plain": "Demand line without safe catalog pairing — not ready for production release on this excerpt.",
+    "factor_labels": [
+      "Demand line without safe catalog pairing"
+    ]
+  },
+  "customer_follow_up_draft_plain": "Thanks for sending this order information over. Our planners still owe a deterministic QA reconciliation on workbook demand before releasing travelers — we'll reach back if substantive gaps surface.\n\n— Draft follow-up • human review required before send"
+}

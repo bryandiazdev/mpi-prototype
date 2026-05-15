@@ -1,0 +1,15 @@
+Subject: New Order - PO 36-39
+From: Tideline Boats Purchasing <purchasing@tidelineboats.example>
+Cc: George Stronach / Production
+
+NEW ORDER DETAIL
+PO 36-39 — Customer: Tideline Boats — Contact George Stronach
+
+Message:
+"We need to placed new order and we'll go with the exact same order on everything that you sent for 36-38."
+
+Forwarded thread trimmed for prototype — no BOM, sketches, upholstery matrix, quantities, dollar amounts,
+material callouts, or ship-to block were included inside this excerpt.
+Expected action: quoting team must reopen historical PO/work order package 36-38 before cloning line items.
+
+--- End excerpt ---

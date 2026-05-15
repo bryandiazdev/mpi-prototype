@@ -1,0 +1,321 @@
+{
+  "customer_name": "Tidelineboats",
+  "po_number": "PO 36-39",
+  "order_date": "",
+  "requested_ship_date": "",
+  "shipping_address": "",
+  "shipping_notes": "George Stronach referenced as collaborator — reconcile contact tree internally.",
+  "billing_information": "Billing artifacts absent from evaluator PDF — cannot stage AR entry.",
+  "source_document": "tidelines.pdf",
+  "extraction_method": "tidelines_deterministic_fallback",
+  "extracted_materials": [],
+  "boat_model": "",
+  "hull_number": "",
+  "line_items": [],
+  "intake_semantic_lines": [
+    {
+      "id": "sem-5bbddf9b-97b2-41db-9889-2959c9c4ad94",
+      "raw_line": "Subject: New Order - PO 36-39",
+      "normalized_line": "subject new order po 36-39",
+      "classification": "metadata",
+      "classifier_confidence": 0.92,
+      "marine_lexicon_hits": [],
+      "uncertainty_flags": [],
+      "classifier_notes": [],
+      "semantic_secondary_labels": [],
+      "routed_to_matcher": false
+    },
+    {
+      "id": "sem-9223f0cb-f5da-4ee7-bfa0-0b74d4d0330b",
+      "raw_line": "From: Tideline Boats Purchasing <purchasing@tidelineboats.example>",
+      "normalized_line": "from tideline boats purchasing purchasing tidelineboats example",
+      "classification": "metadata",
+      "classifier_confidence": 0.92,
+      "marine_lexicon_hits": [],
+      "uncertainty_flags": [],
+      "classifier_notes": [],
+      "semantic_secondary_labels": [],
+      "routed_to_matcher": false
+    },
+    {
+      "id": "sem-ea080469-9037-42a7-bc55-2b579372aca6",
+      "raw_line": "Cc: George Stronach / Production",
+      "normalized_line": "cc george stronach production",
+      "classification": "metadata",
+      "classifier_confidence": 0.92,
+      "marine_lexicon_hits": [],
+      "uncertainty_flags": [],
+      "classifier_notes": [],
+      "semantic_secondary_labels": [],
+      "routed_to_matcher": false
+    },
+    {
+      "id": "sem-4c9263cb-bb82-4614-b26d-16ac451f812e",
+      "raw_line": "NEW ORDER DETAIL",
+      "normalized_line": "new order detail",
+      "classification": "ignore",
+      "classifier_confidence": 0.72,
+      "marine_lexicon_hits": [],
+      "uncertainty_flags": [],
+      "classifier_notes": [],
+      "semantic_secondary_labels": [],
+      "routed_to_matcher": false
+    },
+    {
+      "id": "sem-9b3060ec-0ec1-4b44-a61c-b9f604fd0628",
+      "raw_line": "PO 36-39 — Customer: Tideline Boats — Contact George Stronach",
+      "normalized_line": "po 36-39 customer tideline boats contact george stronach",
+      "classification": "ignore",
+      "classifier_confidence": 0.72,
+      "marine_lexicon_hits": [],
+      "uncertainty_flags": [],
+      "classifier_notes": [],
+      "semantic_secondary_labels": [],
+      "routed_to_matcher": false
+    },
+    {
+      "id": "sem-74904c78-b68a-4311-bb46-ff88005c47a4",
+      "raw_line": "Message:",
+      "normalized_line": "message",
+      "classification": "metadata",
+      "classifier_confidence": 0.92,
+      "marine_lexicon_hits": [],
+      "uncertainty_flags": [],
+      "classifier_notes": [],
+      "semantic_secondary_labels": [],
+      "routed_to_matcher": false
+    },
+    {
+      "id": "sem-7f4679b0-739e-4b58-93b1-9bc392612657",
+      "raw_line": "\"We need to placed new order and we'll go with the exact same order on everything that you sent for 36-38.\"",
+      "normalized_line": "need placed new order ll go exact same order everything sent 36-38",
+      "classification": "ignore",
+      "classifier_confidence": 0.72,
+      "marine_lexicon_hits": [],
+      "uncertainty_flags": [],
+      "classifier_notes": [],
+      "semantic_secondary_labels": [],
+      "routed_to_matcher": false
+    },
+    {
+      "id": "sem-ef41fdd5-b806-4cf5-941f-e64eb2b9fb83",
+      "raw_line": "Forwarded thread trimmed for prototype — no BOM, sketches, upholstery matrix, quantities, dollar amounts,",
+      "normalized_line": "forwarded thread trimmed prototype no bom sketches upholstery matrix quantities dollar amounts",
+      "classification": "material_instruction",
+      "classifier_confidence": 0.86,
+      "marine_lexicon_hits": [],
+      "uncertainty_flags": [],
+      "classifier_notes": [],
+      "semantic_secondary_labels": [],
+      "routed_to_matcher": false
+    },
+    {
+      "id": "sem-64240f06-998b-413e-b6ac-21e9aa7579dc",
+      "raw_line": "material callouts, or ship-to block were included inside this excerpt.",
+      "normalized_line": "material callouts ship-to block were included inside excerpt",
+      "classification": "shipping_note",
+      "classifier_confidence": 0.88,
+      "marine_lexicon_hits": [],
+      "uncertainty_flags": [],
+      "classifier_notes": [],
+      "semantic_secondary_labels": [],
+      "routed_to_matcher": false
+    },
+    {
+      "id": "sem-d30161bd-fe49-4d77-a44f-48101cd6f2c6",
+      "raw_line": "Expected action: quoting team must reopen historical PO/work order package 36-38 before cloning line items.",
+      "normalized_line": "expected action quoting team must reopen historical po/work order package 36-38 before cloning line items",
+      "classification": "ignore",
+      "classifier_confidence": 0.72,
+      "marine_lexicon_hits": [],
+      "uncertainty_flags": [],
+      "classifier_notes": [],
+      "semantic_secondary_labels": [],
+      "routed_to_matcher": false
+    },
+    {
+      "id": "sem-14478512-4531-4402-b9ff-301c1c861d23",
+      "raw_line": "--- End excerpt ---",
+      "normalized_line": "end excerpt ---",
+      "classification": "ignore",
+      "classifier_confidence": 0.72,
+      "marine_lexicon_hits": [],
+      "uncertainty_flags": [],
+      "classifier_notes": [],
+      "semantic_secondary_labels": [],
+      "routed_to_matcher": false
+    }
+  ],
+  "extracted_entities": {
+    "contact_display_name": "",
+    "contact_email": "purchasing@tidelineboats.example",
+    "organization": "Tidelineboats",
+    "po_status_display": "PO 36-39",
+    "shipping_status_display": "Missing",
+    "billing_status_display": "Billing artifacts absent from evaluator PDF — cannot stage AR entry.",
+    "hull_number": "",
+    "boat_model_hint": "",
+    "requested_ship_date": ""
+  },
+  "catalog_reconciliation_summary": {
+    "authoritative_line_matches": 0,
+    "semantic_line_matches": 0,
+    "unresolved_manufacturing_ambiguities": 0,
+    "operational_blockers": []
+  },
+  "missing_information": [
+    "Requested ship date omitted.",
+    "Ship-to dock / forklift contact omitted.",
+    "SKU list + quantities unspecified — cutters cannot derive schedules.",
+    "Internal MPI quoting / BOM packages absent.",
+    "Material matrices (vinyl/thread/piping) absent.",
+    "Referenced historical order PO 36-38 package missing from ingestion bundle.",
+    "Digital approvals trail incomplete inside forward."
+  ],
+  "potential_issues": [
+    "Order explicitly clones unpublished configuration referencing PO 36-38 — duplication risk."
+  ],
+  "human_review_summary": "This draft was created from the loaded order artifact. 0 narrative row(s) were classified as SKU candidates, producing 0 reconciled line items. No manufacturing lines cleared the catalog reconciliation gate — the SKU matrix is intentionally empty until planners attach an authoritative BOM or PO.\n\nSparse forward cites prior fabrication package PO 36-38; evaluator bundle purposely omits archival data.\n\nWithout reopening archival order 36-38, cloning line items would bypass configuration control.\n\nEscalate to customer success plus engineering archival search before authoring SKUs internally.",
+  "overall_confidence": 0.12,
+  "approval_status": "draft_review_required",
+  "audit_log": [
+    {
+      "at": "2026-05-14T21:55:53.752Z",
+      "action": "document.hydrate",
+      "detail": "tidelines_deterministic_fallback"
+    },
+    {
+      "at": "2026-05-14T21:55:53.752Z",
+      "action": "document.snapshot",
+      "detail": "Subject: New Order - PO 36-39\nFrom: Tideline Boats Purchasing <purchasing@tidelineboats.example>\nCc: George Stronach / Production\n\nNEW ORDER DETAIL\nPO 36-39 — Customer: Tideline Boats — Contact George Stronach\n\nMessage:\n"
+    },
+    {
+      "at": "2026-05-14T21:55:53.754Z",
+      "action": "semantic.staging.email_stub",
+      "detail": "lines=11 · SKU lane idle (explicit forward holds no SKU candidates)."
+    },
+    {
+      "at": "2026-05-14T21:55:53.755Z",
+      "action": "finalize.draft_review_gate",
+      "detail": ""
+    }
+  ],
+  "review_delta_groups": [
+    {
+      "id": "missing_information",
+      "title": "A. Missing information",
+      "deltas": [
+        {
+          "severity": "low",
+          "message": "Requested ship date omitted."
+        },
+        {
+          "severity": "low",
+          "message": "Ship-to dock / forklift contact omitted."
+        },
+        {
+          "severity": "low",
+          "message": "SKU list + quantities unspecified — cutters cannot derive schedules."
+        },
+        {
+          "severity": "low",
+          "message": "Internal MPI quoting / BOM packages absent."
+        },
+        {
+          "severity": "low",
+          "message": "Material matrices (vinyl/thread/piping) absent."
+        },
+        {
+          "severity": "low",
+          "message": "Referenced historical order PO 36-38 package missing from ingestion bundle."
+        },
+        {
+          "severity": "low",
+          "message": "Digital approvals trail incomplete inside forward."
+        }
+      ]
+    },
+    {
+      "id": "operational_blockers",
+      "title": "B. Operational blockers",
+      "deltas": [
+        {
+          "severity": "low",
+          "message": "Order explicitly clones unpublished configuration referencing PO 36-38 — duplication risk."
+        }
+      ]
+    }
+  ],
+  "recommended_human_actions": [
+    "Spot-check extracted lines against the source email and signed paperwork before ERP entry."
+  ],
+  "production_safety_status": {
+    "mode": "draft_only",
+    "human_review_required": true,
+    "erp_sync_blocked": false,
+    "catalog_confirmation_needed": false,
+    "indicators": {
+      "missing_po": false,
+      "shipping_ambiguity": false,
+      "material_ambiguity": false
+    },
+    "workbook_catalog_loaded": true
+  },
+  "erp_handoff_panel": {
+    "erp_ready": "REVIEW REQUIRED",
+    "production_handoff": "PENDING HUMAN APPROVAL",
+    "reason_plain": "Continue planner validation on this excerpt before ERP entry.",
+    "blockers": [
+      {
+        "id": "po",
+        "label": "Finalized PO",
+        "status": "resolved",
+        "severity": "low",
+        "explanation": "PO number captured — match it to the executed order paperwork before ERP entry.",
+        "source_cue": "PO 36-39 · PO 36-39"
+      },
+      {
+        "id": "ship",
+        "label": "Shipping destination",
+        "status": "informational",
+        "severity": "medium",
+        "explanation": "No dependable street-level ship-to on this excerpt — confirm whether freight should anchor to inland yard gates vs marina offload.",
+        "source_cue": "Missing"
+      },
+      {
+        "id": "mat",
+        "label": "Material / stitching",
+        "status": "resolved",
+        "severity": "low",
+        "explanation": "No ambiguity phrases detected beside material trims on this ingestion slice — still skim traveler notes for deltas."
+      },
+      {
+        "id": "rev",
+        "label": "Revision confirmation",
+        "status": "resolved",
+        "severity": "low",
+        "explanation": "No revision ambiguity surfaced on extracted lines vs catalog fingerprints for this excerpt."
+      },
+      {
+        "id": "hist",
+        "label": "Historical reference",
+        "status": "resolved",
+        "severity": "low",
+        "explanation": "No prior-hull shorthand detected in routed intake."
+      },
+      {
+        "id": "cat",
+        "label": "Catalog confirmation",
+        "status": "informational",
+        "severity": "low",
+        "explanation": "No structured SKU rows were produced — confirm whether BOM lines were withheld from pasted text."
+      }
+    ]
+  },
+  "production_risk_snapshot": {
+    "level": "Low",
+    "reason_plain": "Residual QA applies on any draft excerpt, yet no elevated production stop rules fired for this seeded sample.",
+    "factor_labels": []
+  },
+  "customer_follow_up_draft_plain": "Thanks for sending this order information over. Our planners still owe a deterministic QA reconciliation on workbook demand before releasing travelers — we'll reach back if substantive gaps surface.\n\n— Draft follow-up • human review required before send"
+}

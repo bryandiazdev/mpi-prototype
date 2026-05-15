@@ -1,0 +1,392 @@
+{
+  "customer_name": "Costa Custom Boats",
+  "po_number": "",
+  "order_date": "",
+  "requested_ship_date": "05/25/26",
+  "shipping_address": "",
+  "shipping_notes": "Visible scan reference · 042826Muter39 — verify barcode with traveler pouch.",
+  "billing_information": "",
+  "source_document": "costa.pdf",
+  "extraction_method": "costa_deterministic_fallback",
+  "extracted_materials": [
+    {
+      "label": "Thread top stitch",
+      "value": "CLEAR"
+    },
+    {
+      "label": "Thread quilting",
+      "value": "MEDIUM GREY GY5"
+    },
+    {
+      "label": "Secondary vinyl",
+      "value": "CAPRICCIO WHITE 10200-0001"
+    },
+    {
+      "label": "Main vinyl & finish piping",
+      "value": "CAPRICCIO WHITE 10200-0001"
+    },
+    {
+      "label": "Accent piping / welting",
+      "value": "CAPRICCIO FOG 10200-0040"
+    },
+    {
+      "label": "Stitch style",
+      "value": "Double Diamond quilt pattern inferred from markings"
+    }
+  ],
+  "boat_model": "39",
+  "hull_number": "",
+  "line_items": [
+    {
+      "raw_description": "CS3901 · Coaming panels (checkbox visibly selected)",
+      "matched_part_number": "CS3901",
+      "quantity": 1,
+      "unit_price": null,
+      "confidence": 0.94,
+      "needs_review": true,
+      "review_reason": "Scan / checkbox fidelity dependency — reconcile against physical approvals before cutters release vinyl. Explicit internal-style SKU fragment detected — treated as BOM candidate. Marine component cues matched: coaming panels, coaming — SKU matching still catalog-grounded.",
+      "found_in_reference_file": true,
+      "semantic_trace_id": "struct-0-d2dbd81b-4da4-4c8c-b0c9-53bac578ce83",
+      "candidate_text_sent_to_matcher": "CS3901 · Coaming panels (checkbox visibly selected)",
+      "semantic_classification_at_intake": "line_item_candidate",
+      "match_type": "authoritative_match",
+      "confidence_visualization": "authoritative",
+      "canonical_catalog_title": "Coaming Panels Checkbox Assembly",
+      "match_reason_codes": [
+        "marine_lexicon_overlap",
+        "exact_sku_detected",
+        "mock_catalog_hit",
+        "workbook_catalog_hit"
+      ],
+      "uncertainty_flags": [
+        "po_missing",
+        "shipping_ambiguity",
+        "handwritten_or_scanned_source",
+        "missing_quantity"
+      ],
+      "catalog_source": "customer-provided SKU",
+      "explainability_plain": "Marine component terminology matched (coaming panels, coaming). Alias scaffolding pulled from condensed matcher text (“cs3901 coaming panels checkbox visibly selected…”). Marine upholstery vocabulary overlapped canonical component language. Narrative included an authoritative MPI/Vendor-style SKU cue. Signal mock catalog hit surfaced during deterministic reconcile. Evaluator workbook contains this SKU anchor. Additional reconcile codes remain listed on the row. QA still insists on workbook sign-off even when confidence reads authoritative."
+    },
+    {
+      "raw_description": "CS3402 · Front Console (checkbox visibly selected)",
+      "matched_part_number": "CS3402",
+      "quantity": 1,
+      "unit_price": null,
+      "confidence": 0.94,
+      "needs_review": true,
+      "review_reason": "Scan / checkbox fidelity dependency — reconcile against physical approvals before cutters release vinyl. Explicit internal-style SKU fragment detected — treated as BOM candidate.",
+      "alternate_matches": [
+        {
+          "part_number": "CS3406",
+          "confidence": 0,
+          "reason": "Same manufacturing family / revision-adjacent SKU"
+        }
+      ],
+      "found_in_reference_file": true,
+      "semantic_trace_id": "struct-1-3535837f-59f7-4816-95cd-bdc9a3fae089",
+      "candidate_text_sent_to_matcher": "CS3402 · Front Console (checkbox visibly selected)",
+      "semantic_classification_at_intake": "line_item_candidate",
+      "match_type": "authoritative_match",
+      "confidence_visualization": "authoritative",
+      "canonical_catalog_title": "Front Console Upholstery Shell",
+      "match_reason_codes": [
+        "exact_sku_detected",
+        "mock_catalog_hit",
+        "workbook_catalog_hit"
+      ],
+      "uncertainty_flags": [
+        "po_missing",
+        "shipping_ambiguity",
+        "handwritten_or_scanned_source",
+        "missing_quantity"
+      ],
+      "catalog_source": "customer-provided SKU",
+      "explainability_plain": "Customer text cited seating hardware such as rear-facing or hinged assemblies that map to traveler language for this SKU family. Alias scaffolding pulled from condensed matcher text (“cs3402 front console checkbox visibly selected…”). Narrative included an authoritative MPI/Vendor-style SKU cue. Signal mock catalog hit surfaced during deterministic reconcile. Evaluator workbook contains this SKU anchor. Catalog attribution: customer-provided SKU. QA still insists on workbook sign-off even when confidence reads authoritative."
+    },
+    {
+      "raw_description": "CS3406 · Aft facing seat assembly (checkbox visibly selected)",
+      "matched_part_number": "CS3406",
+      "quantity": 1,
+      "unit_price": null,
+      "confidence": 0.94,
+      "needs_review": true,
+      "review_reason": "Scan / checkbox fidelity dependency — reconcile against physical approvals before cutters release vinyl. Explicit internal-style SKU fragment detected — treated as BOM candidate. Marine component cues matched: aft facing seat, aft facing — SKU matching still catalog-grounded.",
+      "alternate_matches": [
+        {
+          "part_number": "CS3402",
+          "confidence": 0,
+          "reason": "Same manufacturing family / revision-adjacent SKU"
+        }
+      ],
+      "found_in_reference_file": true,
+      "semantic_trace_id": "struct-2-2f0d1912-4f2c-46c9-9d3a-f0476b406461",
+      "candidate_text_sent_to_matcher": "CS3406 · Aft facing seat assembly (checkbox visibly selected)",
+      "semantic_classification_at_intake": "line_item_candidate",
+      "match_type": "authoritative_match",
+      "confidence_visualization": "authoritative",
+      "canonical_catalog_title": "Aft Facing Seat Assembly",
+      "match_reason_codes": [
+        "marine_lexicon_overlap",
+        "exact_sku_detected",
+        "mock_catalog_hit",
+        "workbook_catalog_hit"
+      ],
+      "uncertainty_flags": [
+        "po_missing",
+        "shipping_ambiguity",
+        "handwritten_or_scanned_source",
+        "missing_quantity"
+      ],
+      "catalog_source": "customer-provided SKU",
+      "explainability_plain": "Customer text cited seating hardware such as rear-facing or hinged assemblies that map to traveler language for this SKU family. Marine component terminology matched (aft facing seat, aft facing). Alias scaffolding pulled from condensed matcher text (“cs3406 aft facing seat assembly checkbox visibly selected…”). Marine upholstery vocabulary overlapped canonical component language. Narrative included an authoritative MPI/Vendor-style SKU cue. Signal mock catalog hit surfaced during deterministic reconcile. Additional reconcile codes remain listed on the row. QA still insists on workbook sign-off even when confidence reads authoritative."
+    }
+  ],
+  "intake_semantic_lines": [
+    {
+      "id": "struct-0-d2dbd81b-4da4-4c8c-b0c9-53bac578ce83",
+      "raw_line": "CS3901 · Coaming panels (checkbox visibly selected)",
+      "normalized_line": "cs3901 coaming panels checkbox visibly selected",
+      "classification": "line_item_candidate",
+      "classifier_confidence": 0.98,
+      "marine_lexicon_hits": [
+        "coaming panels",
+        "coaming"
+      ],
+      "uncertainty_flags": [],
+      "classifier_notes": [
+        "Explicit internal-style SKU fragment detected — treated as BOM candidate.",
+        "Marine component cues matched: coaming panels, coaming — SKU matching still catalog-grounded."
+      ],
+      "semantic_secondary_labels": [],
+      "routed_to_matcher": true
+    },
+    {
+      "id": "struct-1-3535837f-59f7-4816-95cd-bdc9a3fae089",
+      "raw_line": "CS3402 · Front Console (checkbox visibly selected)",
+      "normalized_line": "cs3402 front console checkbox visibly selected",
+      "classification": "line_item_candidate",
+      "classifier_confidence": 0.94,
+      "marine_lexicon_hits": [],
+      "uncertainty_flags": [],
+      "classifier_notes": [
+        "Explicit internal-style SKU fragment detected — treated as BOM candidate."
+      ],
+      "semantic_secondary_labels": [],
+      "routed_to_matcher": true
+    },
+    {
+      "id": "struct-2-2f0d1912-4f2c-46c9-9d3a-f0476b406461",
+      "raw_line": "CS3406 · Aft facing seat assembly (checkbox visibly selected)",
+      "normalized_line": "cs3406 aft facing seat assembly checkbox visibly selected",
+      "classification": "line_item_candidate",
+      "classifier_confidence": 0.98,
+      "marine_lexicon_hits": [
+        "aft facing seat",
+        "aft facing"
+      ],
+      "uncertainty_flags": [],
+      "classifier_notes": [
+        "Explicit internal-style SKU fragment detected — treated as BOM candidate.",
+        "Marine component cues matched: aft facing seat, aft facing — SKU matching still catalog-grounded."
+      ],
+      "semantic_secondary_labels": [],
+      "routed_to_matcher": true
+    }
+  ],
+  "extracted_entities": {
+    "contact_display_name": "",
+    "contact_email": "",
+    "organization": "Costa Custom Boats",
+    "po_status_display": "Missing",
+    "shipping_status_display": "Missing",
+    "billing_status_display": "Missing",
+    "hull_number": "",
+    "boat_model_hint": "39",
+    "requested_ship_date": "05/25/26"
+  },
+  "catalog_reconciliation_summary": {
+    "authoritative_line_matches": 3,
+    "semantic_line_matches": 0,
+    "unresolved_manufacturing_ambiguities": 0,
+    "operational_blockers": [
+      "PO unresolved while SKU demand populated — ERP cannot peg demand against contract waterfall."
+    ]
+  },
+  "missing_information": [
+    "Approved by / signature / date fields unreadable on scan artifact.",
+    "Unchecked CS3904 (Transom Seat) & CS3903 (Bow Cushions) need visual corroboration before cutting."
+  ],
+  "potential_issues": [
+    "Honeycomb stitch language absent on Costa worksheet — downgrade auto trust vs Invincible families."
+  ],
+  "human_review_summary": "This draft was created from the loaded order artifact. 3 narrative row(s) were classified as SKU candidates, producing 3 reconciled line items. None of the matched rows should be released directly to ERP without planner sign-off — confidence and review gates remain engaged. The request lacks a finalized purchase order signal, so keep travelers in draft until those items are closed.\n\nScan/visual extraction flagged — reconcile against physical traveler + manufacturing engineering release.\n\nQuantities presumed 1 per visible tick awaiting formal BOM cross-check.",
+  "overall_confidence": 0.94,
+  "approval_status": "draft_review_required",
+  "audit_log": [
+    {
+      "at": "2026-05-14T21:55:53.755Z",
+      "action": "document.hydrate",
+      "detail": "costa_deterministic_fallback"
+    },
+    {
+      "at": "2026-05-14T21:55:53.755Z",
+      "action": "document.snapshot",
+      "detail": "COSTA CUSTOM BOATS — UPHOLSTERY SELECTION FORM (SCAN WORKING FILE)\nVISIBLE REF / BATCH: 042826Muter39\nBOAT LENGTH / SERIES NOTES: MODEL 39\nREQUESTED FINAL DELIVERY: 05/25/26\n\nCOMPONENT CHECK LIST (DIGITIZED OBSERVATIONS "
+    },
+    {
+      "at": "2026-05-14T21:55:53.755Z",
+      "action": "semantic.matcher.line.1",
+      "detail": "[deterministic_scan_costa] reconcile=authoritative_match surface=CS3901 · Coaming panels (checkbox visibly selected) ⇒ CS3901 conf=0.940 viz=authoritative workbook=hit semanticFlags=0"
+    },
+    {
+      "at": "2026-05-14T21:55:53.756Z",
+      "action": "semantic.matcher.line.2",
+      "detail": "[deterministic_scan_costa] reconcile=authoritative_match surface=CS3402 · Front Console (checkbox visibly selected) ⇒ CS3402 conf=0.940 viz=authoritative workbook=hit semanticFlags=0"
+    },
+    {
+      "at": "2026-05-14T21:55:53.756Z",
+      "action": "semantic.matcher.line.3",
+      "detail": "[deterministic_scan_costa] reconcile=authoritative_match surface=CS3406 · Aft facing seat assembly (checkbox visibly selected) ⇒ CS3406 conf=0.940 viz=authoritative workbook=hit semanticFlags=0"
+    },
+    {
+      "at": "2026-05-14T21:55:53.756Z",
+      "action": "semantic.routing.summary",
+      "detail": "deterministic_scan_costa · staged=3 · sku_pass=3 · commentary_rows=0"
+    },
+    {
+      "at": "2026-05-14T21:55:53.756Z",
+      "action": "finalize.draft_review_gate",
+      "detail": ""
+    }
+  ],
+  "review_delta_groups": [
+    {
+      "id": "missing_information",
+      "title": "A. Missing information",
+      "deltas": [
+        {
+          "severity": "high",
+          "message": "Missing finalized PO: customer messaging indicates pricing before approval.",
+          "source_cue": "Missing"
+        },
+        {
+          "severity": "medium",
+          "message": "Approved by / signature / date fields unreadable on scan artifact."
+        },
+        {
+          "severity": "low",
+          "message": "Unchecked CS3904 (Transom Seat) & CS3903 (Bow Cushions) need visual corroboration before cutting."
+        }
+      ]
+    },
+    {
+      "id": "operational_blockers",
+      "title": "B. Operational blockers",
+      "deltas": [
+        {
+          "severity": "medium",
+          "message": "PO unresolved while SKU demand populated — ERP cannot peg demand against contract waterfall."
+        },
+        {
+          "severity": "low",
+          "message": "Honeycomb stitch language absent on Costa worksheet — downgrade auto trust vs Invincible families."
+        }
+      ]
+    },
+    {
+      "id": "sku_catalog_review",
+      "title": "C. SKU / catalog review",
+      "deltas": [
+        {
+          "severity": "medium",
+          "message": "CS3901: Scan / checkbox fidelity dependency — reconcile against physical approvals before cutters release vinyl. Explicit intern.",
+          "source_cue": "“CS3901 · Coaming panels (checkbox visibly selected)”"
+        },
+        {
+          "severity": "medium",
+          "message": "CS3402: Scan / checkbox fidelity dependency — reconcile against physical approvals before cutters release vinyl. Explicit intern.",
+          "source_cue": "“CS3402 · Front Console (checkbox visibly selected)”"
+        },
+        {
+          "severity": "medium",
+          "message": "CS3406: Scan / checkbox fidelity dependency — reconcile against physical approvals before cutters release vinyl. Explicit intern.",
+          "source_cue": "“CS3406 · Aft facing seat assembly (checkbox visibly selected)”"
+        }
+      ]
+    }
+  ],
+  "recommended_human_actions": [
+    "Request finalized PO before ERP entry."
+  ],
+  "production_safety_status": {
+    "mode": "draft_only",
+    "human_review_required": true,
+    "erp_sync_blocked": true,
+    "catalog_confirmation_needed": false,
+    "indicators": {
+      "missing_po": true,
+      "shipping_ambiguity": false,
+      "material_ambiguity": false
+    },
+    "workbook_catalog_loaded": true
+  },
+  "erp_handoff_panel": {
+    "erp_ready": "NO",
+    "production_handoff": "BLOCKED",
+    "reason_plain": "Required order data and catalog confirmation are incomplete — review: Finalized PO.",
+    "blockers": [
+      {
+        "id": "po",
+        "label": "Finalized PO",
+        "status": "active",
+        "severity": "high",
+        "explanation": "No issued PO captured — planners need a finalized PO reference before ERP entry.",
+        "source_cue": "Missing"
+      },
+      {
+        "id": "ship",
+        "label": "Shipping destination",
+        "status": "informational",
+        "severity": "medium",
+        "explanation": "No dependable street-level ship-to on this excerpt — confirm whether freight should anchor to inland yard gates vs marina offload.",
+        "source_cue": "Missing"
+      },
+      {
+        "id": "mat",
+        "label": "Material / stitching",
+        "status": "resolved",
+        "severity": "low",
+        "explanation": "No ambiguity phrases detected beside material trims on this ingestion slice — still skim traveler notes for deltas."
+      },
+      {
+        "id": "rev",
+        "label": "Revision confirmation",
+        "status": "resolved",
+        "severity": "low",
+        "explanation": "No revision ambiguity surfaced on extracted lines vs catalog fingerprints for this excerpt."
+      },
+      {
+        "id": "hist",
+        "label": "Historical reference",
+        "status": "resolved",
+        "severity": "low",
+        "explanation": "No prior-hull shorthand detected in routed intake."
+      },
+      {
+        "id": "cat",
+        "label": "Catalog confirmation",
+        "status": "resolved",
+        "severity": "low",
+        "explanation": "Demand lines map to authoritative workbook SKUs with no extra catalog flags on this extract."
+      }
+    ]
+  },
+  "production_risk_snapshot": {
+    "level": "High",
+    "reason_plain": "Missing or non-final PO — not ready for production release on this excerpt.",
+    "factor_labels": [
+      "Missing or non-final PO"
+    ]
+  },
+  "customer_follow_up_draft_plain": "Thanks for sending this order information over.\nCould you confirm the finalized PO number (and PDF if available) aligned to purchasing approval?\nOnce we lock those specifics, we can finalize catalog validation and fabrication packets.\n\n— Draft customer follow-up • human review required before send"
+}
